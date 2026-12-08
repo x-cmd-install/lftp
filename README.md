@@ -14,11 +14,11 @@ x install lftp
 
 ## Code insight
 
-Total: **71,668** lines of code across **249** files in the top 5 languages.
+Total: **71,672** lines of code across **249** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 49,878 | 3,592 | 4,653 | 109 |
+| Cpp | 49,882 | 3,593 | 4,653 | 109 |
 | CHeader | 10,001 | 2,232 | 1,991 | 112 |
 | C | 9,834 | 2,074 | 1,105 | 9 |
 | M4 | 1,014 | 353 | 103 | 12 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.9.3` (2024-11-08)
-- **Last commit**: 2026-10-05
+- **Last commit**: 2026-12-07
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 1,308 · **Forks**: 187 · **Open issues**: 646 · **Contributors**: 61
+- **Stars**: 1,308 · **Forks**: 187 · **Open issues**: 646 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 93 · **Open PRs**: 12 · **Closed issues**: 390 · **Open issues**: 256 · **Commits**: 4666
+- **Releases**: 10 · **Merged PRs**: 93 · **Open PRs**: 12 · **Closed issues**: 390 · **Open issues**: 256 · **Commits**: 4667
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 3 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 3 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 0 | 6 | 3 | 1 | 7 | 0 |
-| last720d | 2024-12-16 | 0 | 10 | 5 | 3 | 21 | 11 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-09 | 0 | 0 | 1 | 0 | 0 | 1 |
+| 90d | 2026-09-09 | 0 | 3 | 1 | 0 | 0 | 1 |
+| last180d | 2026-06-11 | 0 | 3 | 1 | 0 | 0 | 4 |
+| 360d | 2025-12-13 | 0 | 6 | 3 | 1 | 7 | 7 |
+| last720d | 2024-12-18 | 0 | 10 | 5 | 3 | 21 | 12 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for lftp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:37:46Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:43:55Z._
