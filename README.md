@@ -14,13 +14,13 @@ x install lftp
 
 ## Code insight
 
-Total: **71,672** lines of code across **249** files in the top 5 languages.
+Total: **71,673** lines of code across **249** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Cpp | 49,882 | 3,593 | 4,653 | 109 |
 | CHeader | 10,001 | 2,232 | 1,991 | 112 |
-| C | 9,834 | 2,074 | 1,105 | 9 |
+| C | 9,835 | 2,074 | 1,105 | 9 |
 | M4 | 1,014 | 353 | 103 | 12 |
 | Sh | 268 | 26 | 49 | 7 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.9.3` (2024-11-08)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-17
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 1,310 · **Forks**: 187 · **Open issues**: 647 · **Contributors**: 62
+- **Stars**: 1,310 · **Forks**: 188 · **Open issues**: 647 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 93 · **Open PRs**: 12 · **Closed issues**: 390 · **Open issues**: 257 · **Commits**: 4667
+- **Releases**: 10 · **Merged PRs**: 93 · **Open PRs**: 12 · **Closed issues**: 390 · **Open issues**: 257 · **Commits**: 4668
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 1 | 1 |
-| last60d | 2026-10-18 | 0 | 0 | 1 | 0 | 1 | 1 |
-| 90d | 2026-09-18 | 0 | 3 | 1 | 0 | 1 | 1 |
-| last180d | 2026-06-20 | 0 | 3 | 1 | 0 | 1 | 4 |
-| 360d | 2025-12-22 | 0 | 6 | 3 | 1 | 8 | 7 |
-| last720d | 2024-12-27 | 0 | 10 | 5 | 3 | 22 | 12 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 1 | 2 |
+| last60d | 2026-10-19 | 0 | 0 | 1 | 0 | 1 | 2 |
+| 90d | 2026-09-19 | 0 | 3 | 1 | 0 | 1 | 2 |
+| last180d | 2026-06-21 | 0 | 3 | 1 | 0 | 1 | 5 |
+| 360d | 2025-12-23 | 0 | 6 | 3 | 1 | 8 | 8 |
+| last720d | 2024-12-28 | 0 | 10 | 5 | 3 | 22 | 13 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for lftp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:01:17Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:15:16Z._
