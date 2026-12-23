@@ -1,85 +1,92 @@
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.4.10
-  origversion: 4.4.10-1
+  version: 4.0.9
+  origversion: 4.0.9-2
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.5.2
-  origversion: 4.5.2-1
+  version: 4.2.3
+  origversion: 4.2.3-2
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.6.0
-  origversion: 4.6.0-1
+  version: 4.3.1
+  origversion: 4.3.1-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.6.1
-  origversion: 4.6.1-1
+  version: 4.3.3
+  origversion: 4.3.3-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.6.2
-  origversion: 4.6.2-1
+  version: 4.3.5
+  origversion: 4.3.5-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.6.3a
-  origversion: 4.6.3a-1
+  version: 4.3.6
+  origversion: 4.3.6-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.7.2
-  origversion: 4.7.2-1
+  version: 4.3.8
+  origversion: 4.3.8-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.7.3
-  origversion: 4.7.3-1
+  version: 4.4.13
+  origversion: 4.4.13-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.7.6
-  origversion: 4.7.6-1
+  version: 4.4.15
+  origversion: 4.4.15-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.7.7
-  origversion: 4.7.7-1
+  version: 4.4.6
+  origversion: 4.4.6-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.7.8
-  origversion: 4.7.8-1
+  version: 4.5.1
+  origversion: 4.5.1-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.8.1
-  origversion: 4.8.1-1
+  version: 4.5.5
+  origversion: 4.5.5-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.6.5
+  origversion: 4.6.5-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -94,41 +101,6 @@
   version: 4.8.4
   origversion: 4.8.4-1
   status: outdated
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: lftp
-  binnames:
-    - lftp
-  visiblename: lftp
-  version: 4.9.2
-  origversion: 4.9.2-3
-  status: outdated
-  maintainers:
-    - noel@debian.org
-  categories:
-    - net
-- repo: parrot
-  subrepo: parrot/main
-  srcname: lftp
-  binnames:
-    - lftp
-  visiblename: lftp
-  version: 4.9.2
-  origversion: 4.9.2-3
-  status: outdated
-  maintainers:
-    - noel@debian.org
-  categories:
-    - net
-- repo: pclinuxos
-  srcname: lftp
-  visiblename: lftp
-  version: 4.9.3
-  origversion: 4.9.3-1pclos2026
-  status: newest
-  summary: Commandline ftp client
-  categories:
-    - Networking/File transfer
 - repo: aixtoolbox
   srcname: lftp
   visiblename: lftp
@@ -146,20 +118,6 @@
   visiblename: lftp
   version: 4.8.4
   origversion: 4.8.4-3.el8
-  status: outdated
-  summary: A sophisticated file transfer program
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - GPLv3+
-  categories:
-    - Applications/Internet
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: lftp
-  visiblename: lftp
-  version: 4.8.4
-  origversion: 4.8.4-7.el8_10
   status: outdated
   summary: A sophisticated file transfer program
   maintainers:
@@ -196,6 +154,20 @@
     - GPLv3+
   categories:
     - Applications/Internet
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: lftp
+  visiblename: lftp
+  version: 4.8.4
+  origversion: 4.8.4-7.el8_10
+  status: outdated
+  summary: A sophisticated file transfer program
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - GPLv3+
+  categories:
+    - Applications/Internet
 - repo: almalinux_9
   subrepo: AppStream
   srcname: lftp
@@ -215,38 +187,6 @@
     - GPLv3+
   categories:
     - Unspecified
-- repo: aosc
-  srcname: app-network/lftp
-  binname: lftp
-  visiblename: lftp
-  version: 4.9.3
-  origversion: null
-  status: newest
-  summary: File transfer program with command line interface
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - net
-- repo: ubuntu_20_04
-  subrepo: focal/main
-  srcname: lftp
-  binnames:
-    - lftp
-  visiblename: lftp
-  version: 4.8.4
-  origversion: 4.8.4-2build3
-  status: outdated
-  maintainers:
-    - noel@debian.org
-  categories:
-    - net
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.3.5
-  origversion: 4.3.5-1
-  status: legacy
-  vulnerable: true
 - repo: aerynos
   srcname: lftp
   visiblename: lftp
@@ -561,6 +501,18 @@
     - GPLv3+
   categories:
     - Networking/File transfer
+- repo: aosc
+  srcname: app-network/lftp
+  binname: lftp
+  visiblename: lftp
+  version: 4.9.3
+  origversion: null
+  status: newest
+  summary: File transfer program with command line interface
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - net
 - repo: arch
   subrepo: extra
   srcname: lftp
@@ -809,7 +761,7 @@
   binname: lftp
   visiblename: lftp
   version: 4.9.3
-  origversion: 4.9.3-r0
+  origversion: 4.9.3-r1
   status: newest
   summary: FTP/HTTP client
   licenses:
@@ -820,7 +772,7 @@
   binname: lftp-man
   visiblename: lftp-man
   version: 4.9.3
-  origversion: 4.9.3-r0
+  origversion: 4.9.3-r1
   status: newest
   summary: FTP/HTTP client (manual pages)
   licenses:
@@ -831,7 +783,7 @@
   binname: lftp-zshcomp
   visiblename: lftp-zshcomp
   version: 4.9.3
-  origversion: 4.9.3-r0
+  origversion: 4.9.3-r1
   status: newest
   summary: FTP/HTTP client (zsh completions)
   licenses:
@@ -1821,6 +1773,41 @@
     - noel@debian.org
   categories:
     - net
+- repo: parrot
+  subrepo: parrot/main
+  srcname: lftp
+  binnames:
+    - lftp
+  visiblename: lftp
+  version: 4.9.2
+  origversion: 4.9.2-3
+  status: outdated
+  maintainers:
+    - noel@debian.org
+  categories:
+    - net
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: lftp
+  binnames:
+    - lftp
+  visiblename: lftp
+  version: 4.9.2
+  origversion: 4.9.2-3
+  status: outdated
+  maintainers:
+    - noel@debian.org
+  categories:
+    - net
+- repo: pclinuxos
+  srcname: lftp
+  visiblename: lftp
+  version: 4.9.3
+  origversion: 4.9.3-1pclos2026
+  status: newest
+  summary: Commandline ftp client
+  categories:
+    - Networking/File transfer
 - repo: pisi_main
   subrepo: main
   srcname: network/ftp/lftp
@@ -2010,6 +1997,19 @@
     - GPLv3+
   categories:
     - Applications/Internet
+- repo: ubuntu_20_04
+  subrepo: focal/main
+  srcname: lftp
+  binnames:
+    - lftp
+  visiblename: lftp
+  version: 4.8.4
+  origversion: 4.8.4-2build3
+  status: outdated
+  maintainers:
+    - noel@debian.org
+  categories:
+    - net
 - repo: rocky_9
   subrepo: AppStream
   srcname: lftp
@@ -2323,19 +2323,6 @@
   categories:
     - net
 - repo: ubuntu_24_04
-  subrepo: noble/main
-  srcname: lftp
-  binnames:
-    - lftp
-  visiblename: lftp
-  version: 4.9.2
-  origversion: 4.9.2-2ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - net
-- repo: ubuntu_24_04
   subrepo: noble-updates/main
   srcname: lftp
   binnames:
@@ -2348,14 +2335,14 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - net
-- repo: ubuntu_25_04
-  subrepo: plucky/main
+- repo: ubuntu_24_04
+  subrepo: noble/main
   srcname: lftp
   binnames:
     - lftp
   visiblename: lftp
   version: 4.9.2
-  origversion: 4.9.2-3ubuntu1
+  origversion: 4.9.2-2ubuntu1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2369,6 +2356,19 @@
   visiblename: lftp
   version: 4.9.2
   origversion: 4.9.2-3ubuntu1.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - net
+- repo: ubuntu_25_04
+  subrepo: plucky/main
+  srcname: lftp
+  binnames:
+    - lftp
+  visiblename: lftp
+  version: 4.9.2
+  origversion: 4.9.2-3ubuntu1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2449,148 +2449,6 @@
   summary: Sophisticated command line based FTP client
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q285893
-  visiblename: lftp
-  version: 4.9.3
-  origversion: null
-  status: newest
-  summary: free software command-line client for several file transfer protocols
-  licenses:
-    - GNU General Public License, version 3.0
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.14
-  origversion: 4.4.14-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.0
-  origversion: 4.4.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.11
-  origversion: 4.4.11-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.1
-  origversion: 4.4.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.13
-  origversion: 4.4.13-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.15
-  origversion: 4.4.15-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.16
-  origversion: 4.4.16-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.2
-  origversion: 4.4.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.3
-  origversion: 4.4.3-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.4
-  origversion: 4.4.4-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.5
-  origversion: 4.4.5-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.6
-  origversion: 4.4.6-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.8
-  origversion: 4.4.8-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.9
-  origversion: 4.4.9-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.5.0
-  origversion: 4.5.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.5.1
-  origversion: 4.5.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.5.3
-  origversion: 4.5.3-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.5.4
-  origversion: 4.5.4-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.5.5
-  origversion: 4.5.5-1
-  status: legacy
-  vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
@@ -2601,15 +2459,36 @@
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.6.4
-  origversion: 4.6.4-1
+  version: 4.6.0
+  origversion: 4.6.0-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.6.5
-  origversion: 4.6.5-1
+  version: 4.6.1
+  origversion: 4.6.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.6.2
+  origversion: 4.6.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.6.3a
+  origversion: 4.6.3a-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.6.4
+  origversion: 4.6.4-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -2636,6 +2515,27 @@
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
+  version: 4.7.2
+  origversion: 4.7.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.7.3
+  origversion: 4.7.3-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.8.0
+  origversion: 4.8.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
   version: 4.7.4
   origversion: 4.7.4-1
   status: legacy
@@ -2650,8 +2550,29 @@
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.8.0
-  origversion: 4.8.0-1
+  version: 4.7.6
+  origversion: 4.7.6-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.7.7
+  origversion: 4.7.7-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.7.8
+  origversion: 4.7.8-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.8.1
+  origversion: 4.8.1-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -2678,149 +2599,8 @@
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.3.0
-  origversion: 4.3.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.3.1
-  origversion: 4.3.1-1
-  status: legacy
-  vulnerable: true
-- repo: amazon_2
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.8
-  origversion: 4.4.8-12.amzn2.1
-  status: outdated
-  summary: A sophisticated file transfer program
-  licenses:
-    - GPLv3+
-  categories:
-    - Applications/Internet
-  vulnerable: true
-- repo: amazon_2
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.8
-  origversion: 4.4.8-8.amzn2.2.1
-  status: outdated
-  summary: A sophisticated file transfer program
-  licenses:
-    - GPLv3+
-  categories:
-    - Applications/Internet
-  vulnerable: true
-- repo: amazon_2
-  srcname: lftp
-  visiblename: lftp
-  version: 4.4.8
-  origversion: 4.4.8-8.amzn2.2
-  status: outdated
-  summary: A sophisticated file transfer program
-  licenses:
-    - GPLv3+
-  categories:
-    - Applications/Internet
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.3.2
-  origversion: 4.3.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.3.3
-  origversion: 4.3.3-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.3.6
-  origversion: 4.3.6-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.3.7
-  origversion: 4.3.7-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.3.8
-  origversion: 4.3.8-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 3.7.11
-  origversion: 3.7.11-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 3.7.13
-  origversion: 3.7.13-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 3.7.15
-  origversion: 3.7.15-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 3.7.15
-  origversion: 3.7.15-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 3.7.15
-  origversion: 3.7.15-3
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.0.10
-  origversion: 4.0.10-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.0.1
-  origversion: 4.0.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.0.3
-  origversion: 4.0.3-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.0.4
-  origversion: 4.0.4-1
+  version: 4.5.2
+  origversion: 4.5.2-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -2842,13 +2622,6 @@
   visiblename: lftp
   version: 4.0.9
   origversion: 4.0.9-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lftp
-  visiblename: lftp
-  version: 4.0.9
-  origversion: 4.0.9-2
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -2903,9 +2676,255 @@
 - repo: aix_osp
   srcname: lftp
   visiblename: lftp
-  version: 4.2.3
-  origversion: 4.2.3-2
+  version: 4.3.0
+  origversion: 4.3.0-1
   status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.3.2
+  origversion: 4.3.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.3.7
+  origversion: 4.3.7-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.0
+  origversion: 4.4.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.10
+  origversion: 4.4.10-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.11
+  origversion: 4.4.11-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.1
+  origversion: 4.4.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.14
+  origversion: 4.4.14-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.16
+  origversion: 4.4.16-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.2
+  origversion: 4.4.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.3
+  origversion: 4.4.3-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.4
+  origversion: 4.4.4-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.5
+  origversion: 4.4.5-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.5.0
+  origversion: 4.5.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.8
+  origversion: 4.4.8-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.9
+  origversion: 4.4.9-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.5.3
+  origversion: 4.5.3-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.5.4
+  origversion: 4.5.4-1
+  status: legacy
+  vulnerable: true
+- repo: amazon_2
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.8
+  origversion: 4.4.8-12.amzn2.1
+  status: outdated
+  summary: A sophisticated file transfer program
+  licenses:
+    - GPLv3+
+  categories:
+    - Applications/Internet
+  vulnerable: true
+- repo: amazon_2
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.8
+  origversion: 4.4.8-8.amzn2.2.1
+  status: outdated
+  summary: A sophisticated file transfer program
+  licenses:
+    - GPLv3+
+  categories:
+    - Applications/Internet
+  vulnerable: true
+- repo: amazon_2
+  srcname: lftp
+  visiblename: lftp
+  version: 4.4.8
+  origversion: 4.4.8-8.amzn2.2
+  status: outdated
+  summary: A sophisticated file transfer program
+  licenses:
+    - GPLv3+
+  categories:
+    - Applications/Internet
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/main
+  srcname: lftp
+  binnames:
+    - lftp
+  visiblename: lftp
+  version: 4.8.1
+  origversion: 4.8.1-1
+  status: outdated
+  maintainers:
+    - noel@debian.org
+  categories:
+    - net
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.0.1
+  origversion: 4.0.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.0.3
+  origversion: 4.0.3-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.0.4
+  origversion: 4.0.4-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 3.7.11
+  origversion: 3.7.11-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 3.7.13
+  origversion: 3.7.13-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 3.7.15
+  origversion: 3.7.15-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 3.7.15
+  origversion: 3.7.15-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 3.7.15
+  origversion: 3.7.15-3
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lftp
+  visiblename: lftp
+  version: 4.0.10
+  origversion: 4.0.10-1
+  status: legacy
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial/main
+  srcname: lftp
+  binnames:
+    - lftp
+  visiblename: lftp
+  version: 4.6.3a
+  origversion: 4.6.3a-1build2
+  status: outdated
+  maintainers:
+    - noel@debian.org
+  categories:
+    - net
   vulnerable: true
 - repo: amazon_1
   subrepo: main
@@ -2969,6 +2988,20 @@
   licenses:
     - GNU GPL 2
   vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/main
+  srcname: lftp
+  binnames:
+    - lftp
+  visiblename: lftp
+  version: 4.8.1
+  origversion: 4.8.1-1ubuntu0.2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - net
+  vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty-updates/main
   srcname: lftp
@@ -3005,48 +3038,6 @@
   visiblename: lftp
   version: 4.6.3a
   origversion: 4.6.3a-1ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - net
-  vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/main
-  srcname: lftp
-  binnames:
-    - lftp
-  visiblename: lftp
-  version: 4.6.3a
-  origversion: 4.6.3a-1build2
-  status: outdated
-  maintainers:
-    - noel@debian.org
-  categories:
-    - net
-  vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/main
-  srcname: lftp
-  binnames:
-    - lftp
-  visiblename: lftp
-  version: 4.8.1
-  origversion: 4.8.1-1
-  status: outdated
-  maintainers:
-    - noel@debian.org
-  categories:
-    - net
-  vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic-updates/main
-  srcname: lftp
-  binnames:
-    - lftp
-  visiblename: lftp
-  version: 4.8.1
-  origversion: 4.8.1-1ubuntu0.2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
