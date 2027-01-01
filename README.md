@@ -48,47 +48,28 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,314 · **Forks**: 189 · **Open issues**: 647 · **Contributors**: 62
+- **Stars**: 1,314 · **Forks**: 190 · **Open issues**: 647 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 93 · **Open PRs**: 46 · **Closed issues**: 390 · **Open issues**: 257 · **Commits**: 4668
+- **Releases**: 10 · **Merged PRs**: 93 · **Open PRs**: 48 · **Closed issues**: 390 · **Open issues**: 257 · **Commits**: 4668
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 34 | 0 | 1 | 2 |
-| last60d | 2026-11-01 | 0 | 0 | 35 | 0 | 1 | 2 |
-| 90d | 2026-10-02 | 0 | 0 | 35 | 0 | 1 | 2 |
-| last180d | 2026-07-04 | 0 | 3 | 35 | 0 | 1 | 5 |
-| 360d | 2026-01-05 | 0 | 6 | 37 | 1 | 8 | 8 |
-| last720d | 2025-01-10 | 0 | 10 | 39 | 3 | 21 | 13 |
+| 30d | 2026-12-02 | 0 | 0 | 36 | 0 | 1 | 2 |
+| last60d | 2026-11-02 | 0 | 0 | 37 | 0 | 1 | 2 |
+| 90d | 2026-10-03 | 0 | 0 | 37 | 0 | 1 | 2 |
+| last180d | 2026-07-05 | 0 | 3 | 37 | 0 | 1 | 5 |
+| 360d | 2026-01-06 | 0 | 6 | 39 | 1 | 7 | 8 |
+| last720d | 2025-01-11 | 0 | 10 | 41 | 3 | 21 | 13 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [lftp-4.9.3.tar.gz](https://github.com/lavv17/lftp/releases/download/v4.9.3/lftp-4.9.3.tar.gz) | 3.2 MiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **266** distros on [repology.org](https://repology.org/project/lftp). **75** are ✅ on the latest upstream release, **114** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.9.3` | ✅ latest |
-| Debian 14 | `4.9.3` | ✅ latest |
-| Debian 13 | `4.9.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.9.3` | ✅ latest |
-| Ubuntu 24.04 LTS | `4.9.2` | ⚠️ outdated |
-| Arch | `4.9.3` | ✅ latest |
-| Homebrew | `4.9.3` | ✅ latest |
-| Fedora rawhide | `4.9.3` | ✅ latest |
-| Nix unstable | `4.9.3` | ✅ latest |
-| Void | `4.9.2` | ⚠️ outdated |
-| Alpine edge | `4.9.3` | ✅ latest |
-| openSUSE Tumbleweed | `4.9.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -99,4 +80,4 @@ Install metadata for lftp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:32:45Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:55:50Z._
