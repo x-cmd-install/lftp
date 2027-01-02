@@ -14,14 +14,14 @@ x install lftp
 
 ## Code insight
 
-Total: **71,673** lines of code across **249** files in the top 5 languages.
+Total: **71,898** lines of code across **248** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 49,882 | 3,593 | 4,653 | 109 |
-| CHeader | 10,001 | 2,232 | 1,991 | 112 |
+| Cpp | 50,075 | 3,627 | 4,653 | 109 |
+| CHeader | 10,023 | 2,238 | 1,993 | 112 |
 | C | 9,835 | 2,074 | 1,105 | 9 |
-| M4 | 1,014 | 353 | 103 | 12 |
+| M4 | 1,023 | 260 | 78 | 11 |
 | Sh | 268 | 26 | 49 | 7 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.9.3` (2024-11-08)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2027-01-01
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 1,314 · **Forks**: 190 · **Open issues**: 647 · **Contributors**: 62
+- **Stars**: 1,316 · **Forks**: 190 · **Open issues**: 647 · **Contributors**: 66
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 93 · **Open PRs**: 48 · **Closed issues**: 390 · **Open issues**: 257 · **Commits**: 4668
+- **Releases**: 10 · **Merged PRs**: 133 · **Open PRs**: 23 · **Closed issues**: 392 · **Open issues**: 255 · **Commits**: 4709
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 36 | 0 | 1 | 2 |
-| last60d | 2026-11-02 | 0 | 0 | 37 | 0 | 1 | 2 |
-| 90d | 2026-10-03 | 0 | 0 | 37 | 0 | 1 | 2 |
-| last180d | 2026-07-05 | 0 | 3 | 37 | 0 | 1 | 5 |
-| 360d | 2026-01-06 | 0 | 6 | 39 | 1 | 7 | 8 |
-| last720d | 2025-01-11 | 0 | 10 | 41 | 3 | 21 | 13 |
+| 30d | 2026-12-03 | 0 | 37 | 15 | 0 | 1 | 40 |
+| last60d | 2026-11-03 | 0 | 37 | 16 | 0 | 1 | 40 |
+| 90d | 2026-10-04 | 0 | 37 | 16 | 0 | 1 | 40 |
+| last180d | 2026-07-06 | 0 | 40 | 16 | 0 | 1 | 43 |
+| 360d | 2026-01-07 | 0 | 45 | 16 | 1 | 7 | 48 |
+| last720d | 2025-01-12 | 0 | 50 | 17 | 4 | 20 | 54 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for lftp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:55:50Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:33:30Z._
